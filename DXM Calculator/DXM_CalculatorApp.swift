@@ -25,7 +25,7 @@ struct DXM_CalculatorApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(value: 0.0, name: "Default Name", type: "HBr")
         }
         .modelContainer(sharedModelContainer)
     }
